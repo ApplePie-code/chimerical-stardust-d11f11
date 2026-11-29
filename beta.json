@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-28 04:39:56",
+  "updated": "2026-11-29 03:37:25",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
     {
       "keyword": "有色金属",
-      "count": 41,
+      "count": 42,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=B7cL1uV42pNTyX4ITOTlkYsS5oDjCvQkMLi3pxja/C8=",
-      "sampleTitle": "有色金属行业点评报告：经济增长显著上修，紧缩预期与需求隐忧并存"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=swcHWrgRV7yDqw1IrsNmwdqBDHl6tozQoeICtKQrQdM=",
+      "sampleTitle": "有色金属行业跟踪周报：流动性回补，金属价格探底回升"
     },
     {
       "keyword": "医药",
-      "count": 37,
+      "count": 36,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=B7cL1uV42pNTyX4ITOTlkXZb50Aai+sTgrPVV2m2Vik=",
