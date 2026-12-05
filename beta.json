@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 11:30:11",
+  "updated": "2026-12-05 04:11:45",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
@@ -84,6 +84,14 @@
       "sampleTitle": "煤炭行业2027年度策略：时间的煤贵"
     },
     {
+      "keyword": "半导体",
+      "count": 8,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=OGKX6f+FOe3uciaALW6i6wBxstZdJOjrh6iR8FkLJRM=",
+      "sampleTitle": "半导体前驱体行业深度：先进制程量价齐升，国产替代加速突围"
+    },
+    {
       "keyword": "家电",
       "count": 7,
       "trend": "rising",
@@ -98,14 +106,6 @@
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0rFfCLDb2ejNiXlQjiPAMUE=",
       "sampleTitle": "证券行业2027年度投资策略：存量出清加速头部集中，中小券商践行精品化道路"
-    },
-    {
-      "keyword": "半导体",
-      "count": 7,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8kyAPIU6qzuN1mMtu3UL0mqE=",
-      "sampleTitle": "电子行业周报：第三季度全球半导体销售额达到5,177亿美元"
     },
     {
       "keyword": "券商",
