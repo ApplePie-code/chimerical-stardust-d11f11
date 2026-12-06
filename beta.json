@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 04:11:45",
+  "updated": "2026-12-06 03:47:07",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
@@ -13,11 +13,11 @@
     },
     {
       "keyword": "有色金属",
-      "count": 35,
+      "count": 36,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8k6J2M1LgkikONxpgfovjT44=",
-      "sampleTitle": "有色金属行业点评报告：白宫降息诉求升温，美联储独立性再受关注"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jxAYO72zLI8xNLm8ueSUG65a9xYI23JR2HYxhChNwVo=",
+      "sampleTitle": "有色金属行业跟踪周报：11月非农爆冷，27年加息预期降温"
     },
     {
       "keyword": "通信",
