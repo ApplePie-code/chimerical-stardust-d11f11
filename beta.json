@@ -1,207 +1,175 @@
 {
-  "updated": "2026-12-06 03:47:07",
+  "updated": "2026-12-08 08:06:14",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
     {
       "keyword": "医药",
-      "count": 37,
+      "count": 39,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8k3RzFhV4SUNJamnuW/vewCk=",
-      "sampleTitle": "医药健康行业研究：阿尔茨海默病专题：Aβ单抗商业化兑现，多元机制引领下一代研发"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDs7cwNRf3iqC+MTad89B/D0=",
+      "sampleTitle": "【粤开生物医药】中国创新药行业点评：出海交易放量叠加盈利拐点，板块逻辑转向业绩兑现"
     },
     {
       "keyword": "有色金属",
-      "count": 36,
+      "count": 33,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jxAYO72zLI8xNLm8ueSUG65a9xYI23JR2HYxhChNwVo=",
-      "sampleTitle": "有色金属行业跟踪周报：11月非农爆冷，27年加息预期降温"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDv10fnn2hdD7Ks0TiyF5wy4=",
+      "sampleTitle": "有色金属行业：近期黄金市场点评：冲高遇阻，反弹失败后重回压制主导"
     },
     {
       "keyword": "通信",
-      "count": 27,
+      "count": 25,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8k2dFSiIEfYr2c9XyC1v+lqI=",
-      "sampleTitle": "通信行业点评报告：重视“Shuffle二龙头”投资机会"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDpmbg5MJkz0K8sYtrRaWwiA=",
+      "sampleTitle": "通信行业周报（11月23日-11月29日）"
     },
     {
       "keyword": "机器人",
-      "count": 26,
+      "count": 24,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0rZPe0wE/kpFhiwllDpiisA=",
-      "sampleTitle": "人形机器人产业化有望加快：物理AI星辰大海"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDm7uQt/OUaofSuXcheJ/AWs=",
+      "sampleTitle": "高端制造行业：四部门点名养老机器人，机构先行、订单待验"
     },
     {
       "keyword": "银行",
-      "count": 21,
+      "count": 19,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8k94NG/z/amXfbXFkLeI43MU=",
-      "sampleTitle": "银行理财2026年12月月报：本轮理财赎回的新启示"
-    },
-    {
-      "keyword": "机械",
-      "count": 17,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=GnYOaaklcxjBg05PLp1MwVg3IQhvEsMMlY5TuaqnNBc=",
-      "sampleTitle": "机械设备行业周报：机器人六维力矩传感器有望进入高速增长期"
-    },
-    {
-      "keyword": "储能",
-      "count": 14,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8kyKREf+nKgg7qPr25W1Ncj4=",
-      "sampleTitle": "新能源行业周报：风电储能招标景气延续，产业链报价持续分化"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDvsCMY/IxAM7xe+1RwO8zoU=",
+      "sampleTitle": "银行行业周报：中期分红密集落地，红利确定性与基本面修复共振"
     },
     {
       "keyword": "化工",
-      "count": 14,
+      "count": 18,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=GnYOaaklcxjBg05PLp1MwRUj/iO5o1uhdldC44wQVVQ=",
-      "sampleTitle": "基础化工：国家层面首个五年计划，合成生物学价值重估"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDthYur2SoWgoFUJdJ5N/bx4=",
+      "sampleTitle": "基础化工行业周报：高温煤焦油、丁苯橡胶涨幅居前，中国特化集团组建"
     },
     {
-      "keyword": "保险",
-      "count": 12,
+      "keyword": "机械",
+      "count": 15,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0mIsNDYBiNxTR7wpZ40jUbU=",
-      "sampleTitle": "带病体保险创新研究报告（2026）"
-    },
-    {
-      "keyword": "煤炭",
-      "count": 10,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0m5a8KRX1+vAQatU9/A9ZcM=",
-      "sampleTitle": "煤炭行业2027年度策略：时间的煤贵"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwN0+a6UQDMKotWfhRTPMCrA=",
+      "sampleTitle": "机械设备行业点评报告：先导基电获近10亿元SOFC金属连接体订单，重视北美AIDC燃机与SOFC主电源需求"
     },
     {
       "keyword": "半导体",
+      "count": 13,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDpVHZdqAmGI7W4plCJr0hKM=",
+      "sampleTitle": "半导体行业研究：供给侧出清+需求侧多点开花，SiC行业有望重回增长阶段"
+    },
+    {
+      "keyword": "储能",
+      "count": 9,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDjFj/d9IZOibxuK45GsM328=",
+      "sampleTitle": "高端制造行业：全球首套600兆瓦级压缩空气储能膨胀机下线，长时储能核心装备自主化再进一步"
+    },
+    {
+      "keyword": "煤炭",
       "count": 8,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=OGKX6f+FOe3uciaALW6i6wBxstZdJOjrh6iR8FkLJRM=",
-      "sampleTitle": "半导体前驱体行业深度：先进制程量价齐升，国产替代加速突围"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwNCAq3N/KdcXmFdghg2L0Vk=",
+      "sampleTitle": "煤炭行业周报：寒潮与采暖支撑下关注产地停产情况和复产进度"
     },
     {
-      "keyword": "家电",
+      "keyword": "保险",
+      "count": 8,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jxAYO72zLI8xNLm8ueSUGwza15Vp7cE4yYZxjkAokao=",
+      "sampleTitle": "非银金融行业周报：波动下看好保险红利价值，重点关注券商左侧机会"
+    },
+    {
+      "keyword": "黄金",
       "count": 7,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=GnYOaaklcxjBg05PLp1MwaZPbQ7BIwhAJ9W4fuES/pk=",
-      "sampleTitle": "家电行业2027年度策略：红利为盾，品牌出海为矛"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDv10fnn2hdD7Ks0TiyF5wy4=",
+      "sampleTitle": "有色金属行业：近期黄金市场点评：冲高遇阻，反弹失败后重回压制主导"
+    },
+    {
+      "keyword": "创新药",
+      "count": 6,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDs7cwNRf3iqC+MTad89B/D0=",
+      "sampleTitle": "【粤开生物医药】中国创新药行业点评：出海交易放量叠加盈利拐点，板块逻辑转向业绩兑现"
     },
     {
       "keyword": "证券",
-      "count": 7,
+      "count": 6,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0rFfCLDb2ejNiXlQjiPAMUE=",
-      "sampleTitle": "证券行业2027年度投资策略：存量出清加速头部集中，中小券商践行精品化道路"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDgP9H9PX5xA0YiT76UFWp8A=",
+      "sampleTitle": "证券Ⅱ行业跟踪报告：交投继续回暖，监管加强投资者合法权益保护"
+    },
+    {
+      "keyword": "创新药",
+      "count": 6,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDs7cwNRf3iqC+MTad89B/D0=",
+      "sampleTitle": "【粤开生物医药】中国创新药行业点评：出海交易放量叠加盈利拐点，板块逻辑转向业绩兑现"
+    },
+    {
+      "keyword": "军工",
+      "count": 6,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDo+Sf0j8FHKEX49f7AmZjl4=",
+      "sampleTitle": "国防军工行业周度观察"
+    },
+    {
+      "keyword": "家电",
+      "count": 5,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jxAYO72zLI8xNLm8ueSUGwKKanGrwWLZ8/kNE5nFbwQ=",
+      "sampleTitle": "家电行业研究：美国黑五线上销售增长11.1%"
     },
     {
       "keyword": "券商",
       "count": 5,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0rFfCLDb2ejNiXlQjiPAMUE=",
-      "sampleTitle": "证券行业2027年度投资策略：存量出清加速头部集中，中小券商践行精品化道路"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jxAYO72zLI8xNLm8ueSUGwza15Vp7cE4yYZxjkAokao=",
+      "sampleTitle": "非银金融行业周报：波动下看好保险红利价值，重点关注券商左侧机会"
     },
     {
-      "keyword": "工程机械",
-      "count": 5,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=85RghSMsuPieW5SXs/dkiE/p2KpKMYOmXZ1UAZrgVD4=",
-      "sampleTitle": "装备制造行业周报（11月第4周）：上海Bauma展显示工程机械需求韧性"
-    },
-    {
-      "keyword": "PCB",
+      "keyword": "半导体设备",
       "count": 4,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=85RghSMsuPieW5SXs/dkiJ2XqgZlC+p3r1vZkTHRHQY=",
-      "sampleTitle": "PCB行业深度：AI算力与新能源双轮驱动，国产替代迈入黄金期"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwGZYnpE7fBDK57cXwv/N4Y8=",
+      "sampleTitle": "电子行业跟踪报告：半导体设备及零部件维持高景气，光掩模材料采购价拟上涨"
     },
     {
       "keyword": "灵巧手",
       "count": 4,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=85RghSMsuPieW5SXs/dkiHjAZnmy8BvcrH569G6+7Bo=",
-      "sampleTitle": "汽车行业周报：灵巧手是物理AI模型突破的硬性条件，是北美大厂的最大公约数"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwG/eIpFCSUOB73EqBFKuFqc=",
+      "sampleTitle": "汽车行业周报：特斯拉FSD入华进度超预期，Optimus灵巧手操作能力可期"
     },
     {
-      "keyword": "创新药",
-      "count": 4,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=te6KBV2v1B6rSvbjV1rhmzoXLdZTU1rqcG1nqj/3XAM=",
-      "sampleTitle": "东吴医药周报：从分子到平台：2026年中国创新药BD出海进展梳理"
-    },
-    {
-      "keyword": "乘用车",
-      "count": 4,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0mL6q1XB/R5ea56vFN659g8=",
-      "sampleTitle": "2026年10月全国新能源乘用车市场深度分析报告"
-    },
-    {
-      "keyword": "营销",
-      "count": 4,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0hqBuACJMud0GfnLHxPVo3Y=",
-      "sampleTitle": "具身智能企业营销战略研究报告"
-    },
-    {
-      "keyword": "创新药",
-      "count": 4,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=te6KBV2v1B6rSvbjV1rhmzoXLdZTU1rqcG1nqj/3XAM=",
-      "sampleTitle": "东吴医药周报：从分子到平台：2026年中国创新药BD出海进展梳理"
-    },
-    {
-      "keyword": "军工",
-      "count": 4,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0u7xNBKEmJ2JwkXUqHoAu54=",
-      "sampleTitle": "军工行业周报：珠海航展临近，行业创下2025年以来单日最高涨幅"
-    },
-    {
-      "keyword": "半导体设备",
+      "keyword": "PCB",
       "count": 3,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=GnYOaaklcxjBg05PLp1MwRGieoq8jsTD9Y7T7ckysXo=",
-      "sampleTitle": "机械设备行业周报：前沿模型改写机器人定价，半导体设备国产替代持续推进"
-    },
-    {
-      "keyword": "低空",
-      "count": 3,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=GnYOaaklcxjBg05PLp1MwRf2CtV0546BnGwJCdp+x5g=",
-      "sampleTitle": "低空经济周报（第49周）：民航局就《民用无人驾驶航空器操控员管理规定（征求意见稿）》征求意见"
-    },
-    {
-      "keyword": "商业航天",
-      "count": 3,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=EudQjXZHNDufYf95Ntah40I2Oew3qEyRMOAefh00M1o=",
-      "sampleTitle": "通信行业专题研究点评：卫星互联网低轨30组卫星成功发射，我国商业航天布局持续加速"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=85RghSMsuPieW5SXs/dkiJ2XqgZlC+p3r1vZkTHRHQY=",
+      "sampleTitle": "PCB行业深度：AI算力与新能源双轮驱动，国产替代迈入黄金期"
     },
     {
       "keyword": "贵金属",
@@ -216,32 +184,64 @@
       "count": 3,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=GnYOaaklcxjBg05PLp1MwaLj05WqogBC5Vyi7dKz8gc=",
-      "sampleTitle": "整车主线周报：欧盟混动车配额落地，本周SW载客车表现较差"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwFb9jEZ0DUzzxEir7Viy7AM=",
+      "sampleTitle": "整车主线周报：车企公布11月产销快讯，本周SW商用载货车表现较差"
     },
     {
-      "keyword": "中药",
+      "keyword": "乘用车",
       "count": 3,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=TuCPxL0nk3otaiaZZ7k8kyI21gt5EjZjJ8KSqSdE2NU=",
-      "sampleTitle": "医药生物行业周报：审批及监管制度优化叠加流感季需求弹性，关注中药板块机遇"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0mL6q1XB/R5ea56vFN659g8=",
+      "sampleTitle": "2026年10月全国新能源乘用车市场深度分析报告"
+    },
+    {
+      "keyword": "智能驾驶",
+      "count": 3,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwO64tJfPxGWDmOC5ozMi0vM=",
+      "sampleTitle": "汽车行业跟踪周报：物理AI周报，FSD在华推送，智能驾驶权重或提升【勘误版】"
+    },
+    {
+      "keyword": "营销",
+      "count": 3,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0hqBuACJMud0GfnLHxPVo3Y=",
+      "sampleTitle": "具身智能企业营销战略研究报告"
+    },
+    {
+      "keyword": "工程机械",
+      "count": 3,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=85RghSMsuPieW5SXs/dkiE/p2KpKMYOmXZ1UAZrgVD4=",
+      "sampleTitle": "装备制造行业周报（11月第4周）：上海Bauma展显示工程机械需求韧性"
+    },
+    {
+      "keyword": "自动化",
+      "count": 3,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vNFQwabmj9Ynv2fvkiGwDwWtpkDElcbvtaprNc/xh4=",
+      "sampleTitle": "计算机行业点评报告：Symbotic：盈利能力改善，仓储自动化布局拓展成长空间"
     },
     {
       "keyword": "卫星",
       "count": 3,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=lnBCGWSPueQW5ySvZd2A0v2eTwymkzvuqnMcbEziU6M=",
-      "sampleTitle": "通信行业点评报告：力箭一号完成首次海上机动发射，天罡卫星升空验证低轨导航增强技术"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jxAYO72zLI8xNLm8ueSUG6kSy4lND/OPaXLPRFbhGhA=",
+      "sampleTitle": "卫星化学及烯烃行业周度动态跟踪"
     },
     {
-      "keyword": "数据中心",
+      "keyword": "先进封装",
       "count": 2,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=te6KBV2v1B6rSvbjV1rhm15w5OHu6itatT/8m8s7bPc=",
-      "sampleTitle": "汽车零部件&机器人&缺电主线周报：小鹏IRON计划2027年1月启动硬件量产，微软拟承担数据中心配套电网扩建费用"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDlAaxXb1M5icM6mg/VKGXZI=",
+      "sampleTitle": "先进封装后道设备国产替代提速：中微首台等离子体晶圆切割设备付运"
     }
   ]
 }
