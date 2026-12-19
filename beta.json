@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18 02:01:55",
+  "updated": "2026-12-19 01:58:07",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
     {
       "keyword": "医药",
-      "count": 30,
+      "count": 29,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WC6i4oweD8oL2oUQT2Hu758=",
@@ -13,39 +13,39 @@
     },
     {
       "keyword": "有色金属",
-      "count": 26,
+      "count": 27,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WCp7cyi23ocj3g9QwGC2bDo=",
-      "sampleTitle": "有色金属行业周报：美联储加息落地，有色金属内外分化"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUQO2Sy2K0z0cGwrHqL2Mr2o=",
+      "sampleTitle": "有色金属行业周报：外库压制、内底稳固，短期维持震荡格局"
+    },
+    {
+      "keyword": "通信",
+      "count": 20,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUeFc1mgXbTS6YKmLEMB8aXI=",
+      "sampleTitle": "通信设备行业点评报告：模型生态下沉，重视端侧AI增长窗口期"
     },
     {
       "keyword": "机器人",
-      "count": 20,
+      "count": 18,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JVsNIy3JWzFaDpyzjiibA2kWHbi7gG5OtBrq8wFm5WI=",
       "sampleTitle": "汽车零部件周观点：OpenAI在华设立全资子公司，机器人产业链催化不断"
     },
     {
-      "keyword": "通信",
-      "count": 19,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUSB9EBC4FYMToSVIZwLPF/g=",
-      "sampleTitle": "通信行业点评报告：Astra/Skydive迭代催化算力消耗，聚焦“光、超节点、液冷”三大主线"
-    },
-    {
       "keyword": "化工",
-      "count": 17,
+      "count": 16,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JVsNIy3JWzFaDpyzjiibA5xJfUm4l3h/66rLfejuey0=",
-      "sampleTitle": "基础化工行业周报：制冷剂价格全线上调，硫磺价格持续回落"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUfqEL1HEJNQjeO3PJUaur2c=",
+      "sampleTitle": "炼油化工行业专题：海运费回落改善炼厂盈利，27年二季度全球炼能趋紧"
     },
     {
       "keyword": "煤炭",
-      "count": 15,
+      "count": 14,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WDFJb6egEW9+KvAJiRR4K5w=",
@@ -53,27 +53,19 @@
     },
     {
       "keyword": "银行",
-      "count": 15,
+      "count": 14,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUd4IIvD3VVmqlrveKinzUtw=",
-      "sampleTitle": "银行业美国资本监管框架修订点评：降低资本要求，支持银行回归信贷"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUbIUgBOQ/XeFvcJl3MZJWvQ=",
+      "sampleTitle": "银行行业投资策略报告：红利延续 韧性为先"
     },
     {
       "keyword": "机械",
-      "count": 12,
+      "count": 13,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUY+L4rcHQlXSNjsjzCBvor8=",
-      "sampleTitle": "工程机械月报：11月挖机内销转负、出口维持两位数增长，装载机内外销同步提速"
-    },
-    {
-      "keyword": "半导体",
-      "count": 10,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=DvT5YubSUDw671DcspAo1+ZRHuNULHxHyt0dNCkhA6E=",
-      "sampleTitle": "半导体划片机深度报告：AI产业及国产替代双轮驱动，国产划片机迎来发展良机"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUTd2AzoWabJnRJXCvTZFTrM=",
+      "sampleTitle": "机械设备行业快评报告：出口韧性犹在，内需有所分化"
     },
     {
       "keyword": "储能",
@@ -84,12 +76,28 @@
       "sampleTitle": "储能2027年年度策略：海外大储高速增长，工商储量能跃升"
     },
     {
+      "keyword": "半导体",
+      "count": 9,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=DvT5YubSUDw671DcspAo1+ZRHuNULHxHyt0dNCkhA6E=",
+      "sampleTitle": "半导体划片机深度报告：AI产业及国产替代双轮驱动，国产划片机迎来发展良机"
+    },
+    {
       "keyword": "军工",
       "count": 8,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WFXryWskg8SzY1de+/AuNzw=",
       "sampleTitle": "军工行业周报：日本拟将安保相关经费提高至GDP的3%"
+    },
+    {
+      "keyword": "锂电",
+      "count": 6,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUUTkL3kLepNio/Dz9cj9Z1k=",
+      "sampleTitle": "锂电行业2027年度策略：涨价及新技术红利延续，科技赛道外延方兴未艾"
     },
     {
       "keyword": "黄金",
@@ -108,14 +116,6 @@
       "sampleTitle": "通信行业点评报告：Astra/Skydive迭代催化算力消耗，聚焦“光、超节点、液冷”三大主线"
     },
     {
-      "keyword": "锂电",
-      "count": 5,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JVsNIy3JWzFaDpyzjiibAyo1EAxjGao+KinPQJA7y5M=",
-      "sampleTitle": "有色金属行业周报：中国锂电产业链进出口数据及锂矿采选企业三季报梳理"
-    },
-    {
       "keyword": "创新药",
       "count": 5,
       "trend": "rising",
@@ -130,14 +130,6 @@
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=DvT5YubSUDw671DcspAo15B4nYITwfZaqkr+8hv01R4=",
       "sampleTitle": "有色金属行业周报：美联储点阵图显示2027年将鹰派加息，贵金属继续承压"
-    },
-    {
-      "keyword": "钢铁",
-      "count": 5,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WKSbfOXGF5JkseRzHJ81fjE=",
-      "sampleTitle": "钢铁行业周报：供给弹性未消、需求淡季确认，成本支撑松动下钢价重心下移"
     },
     {
       "keyword": "证券",
@@ -164,6 +156,14 @@
       "sampleTitle": "2027年CXO及药品板块行业投资策略：CXO景气回暖，创新药加速出海"
     },
     {
+      "keyword": "钢铁",
+      "count": 4,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WKSbfOXGF5JkseRzHJ81fjE=",
+      "sampleTitle": "钢铁行业周报：供给弹性未消、需求淡季确认，成本支撑松动下钢价重心下移"
+    },
+    {
       "keyword": "营销",
       "count": 4,
       "trend": "rising",
@@ -172,20 +172,12 @@
       "sampleTitle": "业务反欺诈与账号安全：跨主体营销补贴如何经不记名礼卡流进回收池"
     },
     {
-      "keyword": "半导体设备",
+      "keyword": "灵巧手",
       "count": 3,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=1vzXvDZmhvW5UaEdIZPeV4Dfk3guA5vqAmZ6i0yt5wI=",
-      "sampleTitle": "半导体设备行业前瞻：AI算力扩产支撑需求，国产替代深化信用分层"
-    },
-    {
-      "keyword": "白酒",
-      "count": 3,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDpcZJn5yS6VYgixeOUcf0vs=",
-      "sampleTitle": "食品饮料行业周报：白酒估值提升，关注稳健的子行业龙头"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUZbiz6woA/kycrqSyvVirP4=",
+      "sampleTitle": "物理AI具身智能行业周报：灵巧手多路线尚未收敛，电子皮肤与热管理重要性凸显"
     },
     {
       "keyword": "卫星",
@@ -196,20 +188,20 @@
       "sampleTitle": "通信行业点评报告：中国移动03星成功入轨，卫星互联网产业化稳步推进"
     },
     {
+      "keyword": "半导体设备",
+      "count": 2,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=1vzXvDZmhvW5UaEdIZPeV4Dfk3guA5vqAmZ6i0yt5wI=",
+      "sampleTitle": "半导体设备行业前瞻：AI算力扩产支撑需求，国产替代深化信用分层"
+    },
+    {
       "keyword": "先进封装",
       "count": 2,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDlAaxXb1M5icM6mg/VKGXZI=",
       "sampleTitle": "先进封装后道设备国产替代提速：中微首台等离子体晶圆切割设备付运"
-    },
-    {
-      "keyword": "灵巧手",
-      "count": 2,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=8WOExQOhNX31pMBE8VIuJJQrdkZ+Z8g4/4uQZhyKCQg=",
-      "sampleTitle": "灵巧手行业研究：打通物理AI的最后一厘米"
     },
     {
       "keyword": "低空",
@@ -226,6 +218,14 @@
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JVsNIy3JWzFaDpyzjiibA1m9kbYk8fDHi+OBjZA2VEQ=",
       "sampleTitle": "通信行业专题研究点评：低轨组网持续推进，商业航天成长空间打开"
+    },
+    {
+      "keyword": "白酒",
+      "count": 2,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=NbpBJwkd9ap0n0voDKdfDpcZJn5yS6VYgixeOUcf0vs=",
+      "sampleTitle": "食品饮料行业周报：白酒估值提升，关注稳健的子行业龙头"
     },
     {
       "keyword": "家电",
