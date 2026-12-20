@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19 01:58:07",
+  "updated": "2026-12-20 01:46:32",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
     {
       "keyword": "医药",
-      "count": 29,
+      "count": 30,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JeVLXAJrlFp68U/ua1p1WC6i4oweD8oL2oUQT2Hu758=",
-      "sampleTitle": "医药生物行业动态点评：中西医协同迎新部署，促进中医药服务提质增效"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jM5dbHhZdd5xgS1ApH4bwu/Vk0Yobpx6smxfYDNU/qI=",
+      "sampleTitle": "医药行业产业研究周报：GPT自主解析冷冻电镜数据，Medra物理AI迈向无人实验室"
     },
     {
       "keyword": "有色金属",
-      "count": 27,
+      "count": 26,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUQO2Sy2K0z0cGwrHqL2Mr2o=",
@@ -29,11 +29,11 @@
     },
     {
       "keyword": "机器人",
-      "count": 18,
+      "count": 19,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=JVsNIy3JWzFaDpyzjiibA2kWHbi7gG5OtBrq8wFm5WI=",
-      "sampleTitle": "汽车零部件周观点：OpenAI在华设立全资子公司，机器人产业链催化不断"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jM5dbHhZdd5xgS1ApH4bwhKFT31W41y30rXR8qB3Nl8=",
+      "sampleTitle": "机械设备行业深度报告：灵巧手：人形机器人的“能力之巅，量产之关”"
     },
     {
       "keyword": "化工",
@@ -64,8 +64,8 @@
       "count": 13,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUTd2AzoWabJnRJXCvTZFTrM=",
-      "sampleTitle": "机械设备行业快评报告：出口韧性犹在，内需有所分化"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jM5dbHhZdd5xgS1ApH4bwhKFT31W41y30rXR8qB3Nl8=",
+      "sampleTitle": "机械设备行业深度报告：灵巧手：人形机器人的“能力之巅，量产之关”"
     },
     {
       "keyword": "储能",
@@ -124,14 +124,6 @@
       "sampleTitle": "2027年CXO及药品板块行业投资策略：CXO景气回暖，创新药加速出海"
     },
     {
-      "keyword": "贵金属",
-      "count": 5,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=DvT5YubSUDw671DcspAo15B4nYITwfZaqkr+8hv01R4=",
-      "sampleTitle": "有色金属行业周报：美联储点阵图显示2027年将鹰派加息，贵金属继续承压"
-    },
-    {
       "keyword": "证券",
       "count": 5,
       "trend": "rising",
@@ -156,6 +148,22 @@
       "sampleTitle": "2027年CXO及药品板块行业投资策略：CXO景气回暖，创新药加速出海"
     },
     {
+      "keyword": "灵巧手",
+      "count": 4,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=jM5dbHhZdd5xgS1ApH4bwhKFT31W41y30rXR8qB3Nl8=",
+      "sampleTitle": "机械设备行业深度报告：灵巧手：人形机器人的“能力之巅，量产之关”"
+    },
+    {
+      "keyword": "贵金属",
+      "count": 4,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=DvT5YubSUDw671DcspAo15B4nYITwfZaqkr+8hv01R4=",
+      "sampleTitle": "有色金属行业周报：美联储点阵图显示2027年将鹰派加息，贵金属继续承压"
+    },
+    {
       "keyword": "钢铁",
       "count": 4,
       "trend": "rising",
@@ -170,14 +178,6 @@
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=DvT5YubSUDw671DcspAo1wId71zOn1KVlmcYq8u22DA=",
       "sampleTitle": "业务反欺诈与账号安全：跨主体营销补贴如何经不记名礼卡流进回收池"
-    },
-    {
-      "keyword": "灵巧手",
-      "count": 3,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=/vn9LQkhQCstyOZjLKptUZbiz6woA/kycrqSyvVirP4=",
-      "sampleTitle": "物理AI具身智能行业周报：灵巧手多路线尚未收敛，电子皮肤与热管理重要性凸显"
     },
     {
       "keyword": "卫星",
