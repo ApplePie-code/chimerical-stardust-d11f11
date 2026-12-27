@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 02:52:14",
+  "updated": "2026-12-27 02:24:09",
   "source": "东方财富研报中心",
   "totalReports": 600,
   "items": [
@@ -37,11 +37,11 @@
     },
     {
       "keyword": "煤炭",
-      "count": 16,
+      "count": 17,
       "trend": "rising",
       "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=tu7KelX6Q4Empcxnb9M2+U4hWiG7uInityGyg/wN+sg=",
-      "sampleTitle": "煤炭行业2027年度策略：安监约束，重塑煤炭供需格局"
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=WeqEXs8SPrjvzCjNbG0tswENiWPv4dT/oxl7greMUgE=",
+      "sampleTitle": "煤炭行业周报：寒潮低库存动力煤强势上涨，补库放缓制约焦煤反弹"
     },
     {
       "keyword": "机械",
@@ -53,7 +53,7 @@
     },
     {
       "keyword": "化工",
-      "count": 15,
+      "count": 14,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=tu7KelX6Q4Empcxnb9M2+SvE6T1B1zDsgdU8YIzzTXc=",
@@ -76,20 +76,20 @@
       "sampleTitle": "军工行业投资策略：十五五开年景气度底部修复，板块进入催化密集期"
     },
     {
+      "keyword": "储能",
+      "count": 9,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=WeqEXs8SPrjvzCjNbG0tsx42e+rE4OZpHDfY1VOTWnA=",
+      "sampleTitle": "容量补偿加速落地，独立储能采招需求持续释放"
+    },
+    {
       "keyword": "半导体",
-      "count": 10,
+      "count": 9,
       "trend": "rising",
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=tu7KelX6Q4Empcxnb9M2+b6tAlfBu66y/6FZ/CJWMY0=",
       "sampleTitle": "国产替代下车规级半导体供应链韧性及议价重构"
-    },
-    {
-      "keyword": "储能",
-      "count": 8,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=tu7KelX6Q4Empcxnb9M2+e8469svEeiknPYZOQPsy3o=",
-      "sampleTitle": "电力设备及新能源行业展望：储能数据边际向好，重视产业链反弹机会"
     },
     {
       "keyword": "家电",
@@ -172,14 +172,6 @@
       "sampleTitle": "商业航天专题四：低轨卫星放量在即，关注价值量高的关键环节"
     },
     {
-      "keyword": "半导体设备",
-      "count": 3,
-      "trend": "rising",
-      "companies": [],
-      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=RLhKXXI6x2ZjeDuY2f/VvZOU1gnR33Pj/qAS26eKoxU=",
-      "sampleTitle": "半导体行业点评报告：MATCH法案列入众议院快速审议清单，看好国产半导体设备零部件、材料战略地位提升"
-    },
-    {
       "keyword": "创新药",
       "count": 3,
       "trend": "rising",
@@ -218,6 +210,14 @@
       "companies": [],
       "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=dpo+dNshHryRET+6d3Z5QpnGitA5Wq+NRf+cm2ISMOA=",
       "sampleTitle": "医药生物行业周报（12月第3周）：ASH国产创新药升格"
+    },
+    {
+      "keyword": "半导体设备",
+      "count": 2,
+      "trend": "rising",
+      "companies": [],
+      "sampleUrl": "https://data.eastmoney.com/report/zw_stock.jshtml?encodeUrl=RLhKXXI6x2ZjeDuY2f/VvZOU1gnR33Pj/qAS26eKoxU=",
+      "sampleTitle": "半导体行业点评报告：MATCH法案列入众议院快速审议清单，看好国产半导体设备零部件、材料战略地位提升"
     },
     {
       "keyword": "数据中心",
